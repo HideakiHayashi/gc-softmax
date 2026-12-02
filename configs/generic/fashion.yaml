@@ -1,0 +1,17 @@
+# Fashion-MNIST (Table II), 10 labels per class.
+dataset: fashion
+backbone: wideresnet
+labels_per_class: 10
+n_epochs: 20
+batch_size: 128
+lr: 0.0001
+warmup_iters: 1000
+n_valid: 100
+sigma: 0.03
+hybrid_weight: 0.01
+p_x_weight: 1.0
+p_y_given_x_weight: 1.0
+n_steps: 20
+sgld_lr: 0.1
+sgld_std: 0.01
+buffer_size: 10000

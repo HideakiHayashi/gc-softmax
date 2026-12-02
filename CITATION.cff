@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "A Hybrid of Generative and Discriminative Models Based on the Gaussian-coupled Softmax Layer"
+authors:
+  - family-names: Hayashi
+    given-names: Hideaki
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "A Hybrid of Generative and Discriminative Models Based on the Gaussian-coupled Softmax Layer"
+  authors:
+    - family-names: Hayashi
+      given-names: Hideaki
+  journal: "IEEE Transactions on Neural Networks and Learning Systems"
+  volume: 36
+  issue: 2
+  start: 2894
+  end: 2904
+  doi: "10.1109/TNNLS.2024.3358113"
+  year: 2025

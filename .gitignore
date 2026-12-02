@@ -1,0 +1,16 @@
+# data and results
+/data/
+/results/
+*.pt
+*.pth
+*.npy
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

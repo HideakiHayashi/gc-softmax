@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gcsoftmax"
+version = "1.0.0"
+description = "A hybrid of generative and discriminative models based on the Gaussian-coupled softmax layer"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Hideaki Hayashi"}]
+requires-python = ">=3.8"
+dependencies = [
+    "torch>=1.10",
+    "torchvision>=0.11",
+    "numpy>=1.20",
+    "matplotlib>=3.3",
+    "pyyaml>=5.4",
+    "medmnist>=2.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["gcsoftmax*"]

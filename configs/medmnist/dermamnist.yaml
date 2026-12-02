@@ -1,0 +1,19 @@
+# MedMNIST / dermamnist (Table I). Labels per class and lambda are set on the command line
+# or by scripts/reproduce_medmnist.sh.
+dataset: dermamnist
+backbone: wideresnet
+n_epochs: 100
+batch_size: 128
+lr: 0.0001
+warmup_iters: 1000
+n_valid: 1000
+sigma: 0.03
+# Gaussian-coupled softmax
+hybrid_weight: 0.1
+p_x_weight: 1.0
+p_y_given_x_weight: 1.0
+# SGLD
+n_steps: 20
+sgld_lr: 0.1
+sgld_std: 0.01
+buffer_size: 10000
